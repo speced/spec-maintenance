@@ -39,7 +39,7 @@
     "@astrojs/check": "^0.9.4",
     "@tsconfig/node20": "^20.1.4",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.10.1",
+    "@types/node": "^26.6.11",
     "mocha": "^11.0.1",
     "typescript": "^5.7.2"
   },
